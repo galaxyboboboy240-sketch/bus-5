@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nusantara Transit — Manajemen Bus Antar Kota</title>
+    <meta
+      name="description"
+      content="Game manajemen bus simulator antar kota realistis di seluruh kepulauan Nusantara dengan peta operasi langsung, kejadian jalan raya, dan kustomisasi teknis armada."
+    />
+    <meta property="og:title" content="Nusantara Transit — Manajemen Bus Antar Kota" />
+    <meta
+      property="og:description"
+      content="Kelola perusahaan otobus antar kota lintas Sumatera, Jawa, Bali, Kalimantan, dan Sulawesi dengan upgrade mesin, tangki BBM, dan suspensi."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F1F5F9] text-[#0F172A] antialiased selection:bg-[#0369A1]/15 selection:text-[#0369A1]">
+    <script>
+      try {
+        if (localStorage.getItem('nusantara_transit_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

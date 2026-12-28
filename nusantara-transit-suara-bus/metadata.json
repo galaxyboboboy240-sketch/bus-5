@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara Transit",
+  "description": "Game manajemen bus simulator antar kota realistis di seluruh kepulauan Nusantara dengan peta operasi langsung, kejadian jalan raya, dan kustomisasi teknis armada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
